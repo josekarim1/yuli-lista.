@@ -1,24 +1,10 @@
-Código de barras,Nombre,Precio costo,Precio venta
-014207,nombre,60,80
-014276,nombre,29.63,39.5
-014202,nombre,48.75,65
-014345,nombre,32.25,43
-013381,nombre,29.63,39.5
-014409,nombre,48,64
-013964,nombre,30.38,40.51
-013554,nombre,46.49,61.99
-013544,nombre,61.88,82.5
-013710,nombre,73.13,97.5
-013837,nombre,55.82,74.42
-014066,nombre,33.38,44.5
-014190,nombre,58.49,77.99
-013323,nombre,9.38,12.51
-013765,nombre,20.63,27.5
-013766,nombre,20.63,27.5
-013520,nombre,50.25,67
-013517,nombre,45,60
-043294,nombre,51.75,69
-014186,nombre,48.75,65
-014067,nombre,33,44
-013836,nombre,21.75,29
-014269,nombre,18.75,25
+CÃ³digo de barras,Nombre,Precio costo,Precio venta
+1014207,nombre,60,80
+1014276,nombre,29.63,39.5
+1014202,nombre,48.75,65
+1014345,nombre,32.25,43
+1013381,nombre,29.63,39.5
+1014409,nombre,48,64
+1013964,nombre,30.38,40.51
+1013554,nombre,46.49,61.99
+1013544,nombre,61.88,82.5
